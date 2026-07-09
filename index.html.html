@@ -1,0 +1,354 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8"/>
+<meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+<title>Vansh Singhal — Digital Marketing Portfolio | DecodeLabs 2026</title>
+<style>
+:root{
+  --blue:#1A73E8;--dark:#0D1B2E;--green:#34A853;--orange:#E8500A;
+  --purple:#7C3AED;--text:#222;--grey:#666;--border:#e0e8f5;--surface:#f4f7fb;
+}
+*{margin:0;padding:0;box-sizing:border-box;}
+html{scroll-behavior:smooth;}
+body{font-family:'Segoe UI',Arial,sans-serif;background:#0D1B2E;color:white;}
+
+/* NAV */
+nav{position:fixed;top:0;left:0;right:0;z-index:100;background:rgba(13,27,46,0.95);backdrop-filter:blur(10px);padding:16px 40px;display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid rgba(255,255,255,0.1);}
+nav .logo{font-size:1.2rem;font-weight:800;color:white;letter-spacing:1px;}
+nav .logo span{color:#1A73E8;}
+nav .nav-links{display:flex;gap:28px;}
+nav .nav-links a{color:rgba(255,255,255,0.7);text-decoration:none;font-size:0.88rem;font-weight:500;transition:color 0.2s;}
+nav .nav-links a:hover{color:white;}
+nav .nav-cta{background:#1A73E8;color:white;padding:8px 20px;border-radius:20px;font-size:0.82rem;font-weight:600;text-decoration:none;}
+
+/* HERO */
+.hero{min-height:100vh;display:flex;align-items:center;justify-content:center;text-align:center;padding:100px 20px 60px;background:radial-gradient(ellipse at 50% 0%,rgba(26,115,232,0.15) 0%,transparent 70%),linear-gradient(180deg,#0D1B2E 0%,#0a1628 100%);}
+.hero-tag{font-size:0.78rem;font-weight:700;color:#1A73E8;letter-spacing:3px;text-transform:uppercase;margin-bottom:20px;}
+.hero h1{font-size:clamp(2.5rem,6vw,4.5rem);font-weight:900;line-height:1.1;margin-bottom:16px;}
+.hero h1 span{background:linear-gradient(135deg,#1A73E8,#34A853);-webkit-background-clip:text;-webkit-text-fill-color:transparent;background-clip:text;}
+.hero .subtitle{font-size:1.2rem;color:rgba(255,255,255,0.65);margin-bottom:12px;max-width:600px;margin-left:auto;margin-right:auto;}
+.hero .college{font-size:0.9rem;color:rgba(255,255,255,0.45);margin-bottom:40px;}
+.hero-btns{display:flex;gap:16px;justify-content:center;flex-wrap:wrap;}
+.btn-primary{background:#1A73E8;color:white;padding:14px 32px;border-radius:30px;text-decoration:none;font-weight:700;font-size:0.95rem;transition:transform 0.2s;}
+.btn-primary:hover{transform:translateY(-2px);}
+.btn-outline{border:2px solid rgba(255,255,255,0.3);color:white;padding:14px 32px;border-radius:30px;text-decoration:none;font-weight:600;font-size:0.95rem;transition:all 0.2s;}
+.btn-outline:hover{border-color:white;}
+.hero-stats{display:flex;gap:40px;justify-content:center;margin-top:60px;flex-wrap:wrap;}
+.stat{text-align:center;}
+.stat .num{font-size:2rem;font-weight:800;color:#1A73E8;}
+.stat .lbl{font-size:0.78rem;color:rgba(255,255,255,0.5);margin-top:4px;}
+
+/* SECTIONS */
+section{padding:80px 20px;}
+.container{max-width:1100px;margin:0 auto;}
+.section-tag{font-size:0.75rem;font-weight:700;color:#1A73E8;letter-spacing:3px;text-transform:uppercase;margin-bottom:12px;}
+.section-title{font-size:clamp(1.8rem,3vw,2.5rem);font-weight:800;margin-bottom:12px;}
+.section-sub{font-size:1rem;color:rgba(255,255,255,0.55);max-width:600px;}
+
+/* ABOUT */
+.about{background:#0a1628;}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:60px;align-items:center;margin-top:48px;}
+@media(max-width:700px){.about-grid{grid-template-columns:1fr;gap:32px;}}
+.about-card{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:16px;padding:24px;}
+.about-card h3{font-size:1rem;color:#1A73E8;margin-bottom:16px;font-weight:700;}
+.skill-tag{display:inline-block;background:rgba(26,115,232,0.15);border:1px solid rgba(26,115,232,0.3);color:#60a5fa;padding:5px 14px;border-radius:20px;font-size:0.8rem;margin:4px;font-weight:500;}
+.info-row{display:flex;justify-content:space-between;padding:10px 0;border-bottom:1px solid rgba(255,255,255,0.06);font-size:0.9rem;}
+.info-row .k{color:rgba(255,255,255,0.5);}
+.info-row .v{color:white;font-weight:500;}
+
+/* PROJECTS */
+.projects{background:#0D1B2E;}
+.projects-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(480px,1fr));gap:24px;margin-top:48px;}
+@media(max-width:520px){.projects-grid{grid-template-columns:1fr;}}
+.project-card{background:rgba(255,255,255,0.03);border:1px solid rgba(255,255,255,0.08);border-radius:20px;overflow:hidden;transition:transform 0.3s,border-color 0.3s;}
+.project-card:hover{transform:translateY(-4px);border-color:rgba(26,115,232,0.4);}
+.project-header{padding:28px 28px 20px;}
+.project-num{font-size:0.72rem;font-weight:700;letter-spacing:2px;text-transform:uppercase;margin-bottom:10px;}
+.project-num.p1{color:#1A73E8;}
+.project-num.p2{color:#E8500A;}
+.project-num.p3{color:#34A853;}
+.project-num.p4{color:#7C3AED;}
+.project-title{font-size:1.25rem;font-weight:800;margin-bottom:8px;}
+.project-desc{font-size:0.88rem;color:rgba(255,255,255,0.55);line-height:1.65;}
+.project-body{padding:0 28px 20px;}
+.project-tags{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0;}
+.ptag{font-size:0.75rem;padding:4px 12px;border-radius:12px;font-weight:600;}
+.ptag.blue{background:rgba(26,115,232,0.15);color:#60a5fa;}
+.ptag.orange{background:rgba(232,80,10,0.15);color:#fb923c;}
+.ptag.green{background:rgba(52,168,83,0.15);color:#4ade80;}
+.ptag.purple{background:rgba(124,58,237,0.15);color:#a78bfa;}
+.project-metrics{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin:16px 0;}
+.pm{background:rgba(255,255,255,0.04);border-radius:10px;padding:12px;text-align:center;}
+.pm .v{font-size:1.1rem;font-weight:800;}
+.pm .l{font-size:0.7rem;color:rgba(255,255,255,0.45);margin-top:2px;}
+.project-footer{padding:16px 28px 24px;border-top:1px solid rgba(255,255,255,0.06);display:flex;gap:12px;flex-wrap:wrap;}
+.proj-link{padding:8px 18px;border-radius:20px;font-size:0.8rem;font-weight:600;text-decoration:none;transition:all 0.2s;}
+.proj-link.primary{background:#1A73E8;color:white;}
+.proj-link.outline{border:1px solid rgba(255,255,255,0.2);color:rgba(255,255,255,0.75);}
+.proj-link:hover{opacity:0.85;}
+
+/* SKILLS */
+.skills{background:#0a1628;}
+.skills-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px;margin-top:48px;}
+.skill-card{background:rgba(255,255,255,0.04);border:1px solid rgba(255,255,255,0.08);border-radius:14px;padding:20px;text-align:center;}
+.skill-card .icon{font-size:2rem;margin-bottom:10px;}
+.skill-card h4{font-size:0.92rem;font-weight:700;margin-bottom:6px;}
+.skill-card p{font-size:0.78rem;color:rgba(255,255,255,0.5);}
+
+/* CONTACT */
+.contact{background:#0D1B2E;text-align:center;}
+.contact-card{background:rgba(26,115,232,0.08);border:1px solid rgba(26,115,232,0.2);border-radius:24px;padding:60px 40px;max-width:700px;margin:48px auto 0;}
+.contact-links{display:flex;gap:16px;justify-content:center;margin-top:32px;flex-wrap:wrap;}
+.contact-link{display:flex;align-items:center;gap:8px;padding:12px 24px;border-radius:24px;text-decoration:none;font-size:0.88rem;font-weight:600;transition:all 0.2s;}
+.contact-link.li{background:#0a66c2;color:white;}
+.contact-link.gh{background:#333;color:white;}
+.contact-link.em{background:rgba(255,255,255,0.08);border:1px solid rgba(255,255,255,0.15);color:white;}
+.contact-link:hover{opacity:0.85;transform:translateY(-2px);}
+
+/* FOOTER */
+footer{background:#060e1a;text-align:center;padding:32px 20px;color:rgba(255,255,255,0.35);font-size:0.82rem;border-top:1px solid rgba(255,255,255,0.05);}
+footer strong{color:rgba(255,255,255,0.6);}
+
+/* SCROLL ANIMATION */
+.fade-in{opacity:0;transform:translateY(20px);transition:opacity 0.6s,transform 0.6s;}
+.fade-in.visible{opacity:1;transform:translateY(0);}
+</style>
+</head>
+<body>
+
+<!-- NAV -->
+<nav>
+  <div class="logo">VANSH<span>.</span></div>
+  <div class="nav-links">
+    <a href="#about">About</a>
+    <a href="#projects">Projects</a>
+    <a href="#skills">Skills</a>
+    <a href="#contact">Contact</a>
+  </div>
+  <a href="#contact" class="nav-cta">Hire Me</a>
+</nav>
+
+<!-- HERO -->
+<section class="hero">
+  <div>
+    <div class="hero-tag">Digital Marketing Portfolio · DecodeLabs 2026</div>
+    <h1>Vansh <span>Singhal</span></h1>
+    <p class="subtitle">Digital Marketing Specialist — turning data into strategy, content into conversions, and analytics into growth.</p>
+    <p class="college">BBA Student · DDUMC College · Meerut, UP · DecodeLabs Intern Batch 2026</p>
+    <div class="hero-btns">
+      <a href="#projects" class="btn-primary">View My Projects</a>
+      <a href="https://www.linkedin.com/in/vansh-singhal-2903b734a" target="_blank" class="btn-outline">LinkedIn Profile</a>
+    </div>
+    <div class="hero-stats">
+      <div class="stat"><div class="num">4</div><div class="lbl">Projects Completed</div></div>
+      <div class="stat"><div class="num">20</div><div class="lbl">Keywords Researched</div></div>
+      <div class="stat"><div class="num">30</div><div class="lbl">Day Content Strategy</div></div>
+      <div class="stat"><div class="num">73K+</div><div class="lbl">Social Reach Analysed</div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ABOUT -->
+<section class="about" id="about">
+  <div class="container">
+    <div class="section-tag fade-in">About Me</div>
+    <h2 class="section-title fade-in">From BBA Student to<br/>Data-Driven Marketer</h2>
+    <div class="about-grid fade-in">
+      <div>
+        <div class="about-card" style="margin-bottom:16px;">
+          <h3>Personal Info</h3>
+          <div class="info-row"><span class="k">Name</span><span class="v">Vansh Singhal</span></div>
+          <div class="info-row"><span class="k">Degree</span><span class="v">BBA</span></div>
+          <div class="info-row"><span class="k">College</span><span class="v">DDUMC College, Meerut</span></div>
+          <div class="info-row"><span class="k">Internship</span><span class="v">DecodeLabs — Batch 2026</span></div>
+          <div class="info-row"><span class="k">Location</span><span class="v">Meerut, Uttar Pradesh</span></div>
+          <div class="info-row" style="border:none;"><span class="k">Status</span><span class="v" style="color:#34A853;">✅ Available for Opportunities</span></div>
+        </div>
+      </div>
+      <div>
+        <div class="about-card">
+          <h3>Skills Acquired</h3>
+          <div style="margin-top:8px;">
+            <span class="skill-tag">Social Media Strategy</span>
+            <span class="skill-tag">SEO & Keyword Research</span>
+            <span class="skill-tag">Content Writing</span>
+            <span class="skill-tag">On-Page SEO</span>
+            <span class="skill-tag">Social Media Analytics</span>
+            <span class="skill-tag">KPI Tracking</span>
+            <span class="skill-tag">Audience Research</span>
+            <span class="skill-tag">CTA Engineering</span>
+            <span class="skill-tag">KGR Formula</span>
+            <span class="skill-tag">Content Planning</span>
+            <span class="skill-tag">Data Interpretation</span>
+            <span class="skill-tag">Performance Reporting</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- PROJECTS -->
+<section class="projects" id="projects">
+  <div class="container">
+    <div class="section-tag fade-in">Case Studies</div>
+    <h2 class="section-title fade-in">4 Real-World Projects</h2>
+    <p class="section-sub fade-in">Each project is a complete marketing deliverable — built from scratch using industry frameworks and verified by DecodeLabs.</p>
+
+    <div class="projects-grid">
+
+      <!-- PROJECT 1 -->
+      <div class="project-card fade-in">
+        <div class="project-header">
+          <div class="project-num p1">Project 01 · Social Media</div>
+          <h3 class="project-title">Social Media Content Plan</h3>
+          <p class="project-desc">Built a complete 30-day social media strategy for SkillForge EdTech platform. Mapped audience psychology across LinkedIn (B2B) and Instagram (B2C) using the Psychological Funnel model.</p>
+        </div>
+        <div class="project-body">
+          <div class="project-tags">
+            <span class="ptag blue">Content Planning</span>
+            <span class="ptag blue">Audience Mapping</span>
+            <span class="ptag blue">30-Day Strategy</span>
+            <span class="ptag blue">LinkedIn + Instagram</span>
+          </div>
+          <div class="project-metrics">
+            <div class="pm"><div class="v" style="color:#1A73E8;">1,689</div><div class="l">LinkedIn profile views target</div></div>
+            <div class="pm"><div class="v" style="color:#1A73E8;">3.16x</div><div class="l">Instagram DM increase</div></div>
+            <div class="pm"><div class="v" style="color:#1A73E8;">30</div><div class="l">Day content calendar</div></div>
+          </div>
+        </div>
+        <div class="project-footer">
+          <a href="https://singhalvanshwww363.github.io/Digital-Marketing-Project1-DecodeLabs/SkillForge_SocialMediaContentPlan.html" target="_blank" class="proj-link primary">🔗 Live Demo</a>
+          <a href="https://github.com/singhalvanshwww363/Digital-Marketing-Project1-DecodeLabs" target="_blank" class="proj-link outline">📁 GitHub</a>
+        </div>
+      </div>
+
+      <!-- PROJECT 2 -->
+      <div class="project-card fade-in">
+        <div class="project-header">
+          <div class="project-num p2">Project 02 · SEO</div>
+          <h3 class="project-title">SEO Basics & Keyword Research</h3>
+          <p class="project-desc">Researched and verified 20 long-tail keywords using the KGR formula. All keywords scored KGR &lt;0.25 — qualifying for rank-in-days category. Applied search intent mapping across 4 archetypes.</p>
+        </div>
+        <div class="project-body">
+          <div class="project-tags">
+            <span class="ptag orange">SEO Fundamentals</span>
+            <span class="ptag orange">Keyword Research</span>
+            <span class="ptag orange">KGR Formula</span>
+            <span class="ptag orange">Search Intent</span>
+          </div>
+          <div class="project-metrics">
+            <div class="pm"><div class="v" style="color:#E8500A;">20</div><div class="l">Verified keywords</div></div>
+            <div class="pm"><div class="v" style="color:#E8500A;">&lt;0.25</div><div class="l">KGR score all keywords</div></div>
+            <div class="pm"><div class="v" style="color:#E8500A;">91%</div><div class="l">Searches are long-tail</div></div>
+          </div>
+        </div>
+        <div class="project-footer">
+          <a href="https://singhalvanshwww363.github.io/Digital-Marketing-Project2-DecodeLabs/SkillForge_SEO_KeywordResearch.html" target="_blank" class="proj-link primary">🔗 Live Demo</a>
+          <a href="https://github.com/singhalvanshwww363/Digital-Marketing-Project2-DecodeLabs" target="_blank" class="proj-link outline">📁 GitHub</a>
+        </div>
+      </div>
+
+      <!-- PROJECT 3 -->
+      <div class="project-card fade-in">
+        <div class="project-header">
+          <div class="project-num p3">Project 03 · Content Writing</div>
+          <h3 class="project-title">Content Writing & Optimization</h3>
+          <p class="project-desc">Engineered a fully optimized SEO blog post using the IPO Content Model. Applied H1/H2/H3 Logic Skeleton, 1-2% keyword density, Information Gain strategy, and low-friction CTA engineering.</p>
+        </div>
+        <div class="project-body">
+          <div class="project-tags">
+            <span class="ptag green">Content Writing</span>
+            <span class="ptag green">On-Page SEO</span>
+            <span class="ptag green">IPO Model</span>
+            <span class="ptag green">CTA Engineering</span>
+          </div>
+          <div class="project-metrics">
+            <div class="pm"><div class="v" style="color:#34A853;">1-2%</div><div class="l">Keyword density target</div></div>
+            <div class="pm"><div class="v" style="color:#34A853;">H1/H2/H3</div><div class="l">Logic skeleton used</div></div>
+            <div class="pm"><div class="v" style="color:#34A853;">800+</div><div class="l">Word SEO blog written</div></div>
+          </div>
+        </div>
+        <div class="project-footer">
+          <a href="https://singhalvanshwww363.github.io/Digital-Marketing-Project3-DecodeLabs/SkillForge_ContentWriting_Optimization.html" target="_blank" class="proj-link primary">🔗 Live Demo</a>
+          <a href="https://github.com/singhalvanshwww363/Digital-Marketing-Project3-DecodeLabs" target="_blank" class="proj-link outline">📁 GitHub</a>
+        </div>
+      </div>
+
+      <!-- PROJECT 4 -->
+      <div class="project-card fade-in">
+        <div class="project-header">
+          <div class="project-num p4">Project 04 · Analytics</div>
+          <h3 class="project-title">Social Media Analytics & Reporting</h3>
+          <p class="project-desc">Built a complete social media analytics dashboard and monthly performance report. Tracked 8 KPIs across LinkedIn, Instagram & Facebook. Delivered 6 data-backed strategy recommendations.</p>
+        </div>
+        <div class="project-body">
+          <div class="project-tags">
+            <span class="ptag purple">Analytics</span>
+            <span class="ptag purple">KPI Tracking</span>
+            <span class="ptag purple">Performance Report</span>
+            <span class="ptag purple">Data Strategy</span>
+          </div>
+          <div class="project-metrics">
+            <div class="pm"><div class="v" style="color:#7C3AED;">73.6K</div><div class="l">Total reach analysed</div></div>
+            <div class="pm"><div class="v" style="color:#7C3AED;">4.2%</div><div class="l">Engagement rate achieved</div></div>
+            <div class="pm"><div class="v" style="color:#7C3AED;">8</div><div class="l">KPIs tracked</div></div>
+          </div>
+        </div>
+        <div class="project-footer">
+          <a href="https://singhalvanshwww363.github.io/Digital-Marketing-Project4-DecodeLabs/SkillForge_SocialMedia_Analytics.html" target="_blank" class="proj-link primary">🔗 Live Demo</a>
+          <a href="https://github.com/singhalvanshwww363/Digital-Marketing-Project4-DecodeLabs" target="_blank" class="proj-link outline">📁 GitHub</a>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<!-- SKILLS -->
+<section class="skills" id="skills">
+  <div class="container">
+    <div class="section-tag fade-in">Expertise</div>
+    <h2 class="section-title fade-in">Skills & Tools</h2>
+    <div class="skills-grid fade-in">
+      <div class="skill-card"><div class="icon">📱</div><h4>Social Media Strategy</h4><p>LinkedIn, Instagram, Facebook content planning and scheduling</p></div>
+      <div class="skill-card"><div class="icon">🔍</div><h4>SEO & Keywords</h4><p>KGR formula, long-tail strategy, search intent mapping</p></div>
+      <div class="skill-card"><div class="icon">✍️</div><h4>Content Writing</h4><p>SEO blogs, IPO model, H1/H2/H3 logic skeleton, CTA engineering</p></div>
+      <div class="skill-card"><div class="icon">📊</div><h4>Analytics & Reporting</h4><p>KPI tracking, engagement rate, CTR, monthly performance reports</p></div>
+      <div class="skill-card"><div class="icon">🎯</div><h4>Audience Research</h4><p>B2B & B2C audience mapping, persona building, behaviour analysis</p></div>
+      <div class="skill-card"><div class="icon">💡</div><h4>Data-Driven Strategy</h4><p>Turning analytics into actionable marketing recommendations</p></div>
+    </div>
+  </div>
+</section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+  <div class="container">
+    <div class="section-tag fade-in">Get In Touch</div>
+    <h2 class="section-title fade-in">Let's Connect</h2>
+    <div class="contact-card fade-in">
+      <p style="font-size:1.05rem;color:rgba(255,255,255,0.7);line-height:1.7;">I'm a BBA student at DDUMC College building real-world digital marketing skills through DecodeLabs. Open to internship opportunities, freelance projects, and collaborations.</p>
+      <div class="contact-links">
+        <a href="https://www.linkedin.com/in/vansh-singhal-2903b734a" target="_blank" class="contact-link li">🔵 LinkedIn</a>
+        <a href="https://github.com/singhalvanshwww363" target="_blank" class="contact-link gh">⚫ GitHub</a>
+        <a href="mailto:decodelabs.tech@gmail.com" class="contact-link em">✉️ Email</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <strong>Vansh Singhal</strong> · BBA Student · DDUMC College · Meerut<br/>
+  Powered by <strong>DecodeLabs</strong> · Digital Marketing Industrial Training · Batch 2026
+</footer>
+
+<script>
+// Scroll animation
+const observer = new IntersectionObserver((entries) => {
+  entries.forEach(e => { if(e.isIntersecting) e.target.classList.add('visible'); });
+}, {threshold: 0.1});
+document.querySelectorAll('.fade-in').forEach(el => observer.observe(el));
+</script>
+</body>
+</html>
